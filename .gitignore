@@ -4,3 +4,6 @@
 .RDataTmp1
 .RHistory
 .Rhistory
+
+# Sessão R (pode conter microdados — repositório público)
+.RData
